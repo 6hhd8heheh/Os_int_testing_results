@@ -126,7 +126,7 @@ jobs:
           sudo systemctl start tailscaled
           sleep 5
           while [ ! -S /var/run/tailscale/tailscaled.sock ]; do sleep 1; done
-          sudo tailscale up --authkey=tskey-auth-kZ57pLuYF121CNTRL-895hjaRLkJjF8jFSaoDpJjmLvWmNK7VXc --hostname=debian-kvm-vm --accept-routes
+          sudo tailscale up --tskey-auth-kgRTfQ9yrm11CNTRL-XHh9HVak7TKxn8jKfudCTKUzeJ44254ce --hostname=debian-kvm-vm --accept-routes
           TS_IP=$(tailscale ip -4 | head -1)
           echo "$TS_IP" > /tmp/ts_ip.txt
 
